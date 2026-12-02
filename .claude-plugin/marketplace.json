@@ -1,0 +1,24 @@
+{
+  "name": "scalancy-plugins",
+  "owner": {
+    "name": "Scalancy",
+    "url": "https://scalancy.com"
+  },
+  "metadata": {
+    "description": "Les plugins gratuits de Scalancy pour Claude : des process financiers et administratifs confiés à Claude, où Claude prépare et vous décidez."
+  },
+  "plugins": [
+    {
+      "name": "business-plan",
+      "source": "./business-plan",
+      "description": "Business plan guidé : Claude vous guide pas à pas dans l'exercice du business plan, simule tous les scénarios avant tout Excel, chiffre chaque arbitrage et calibre le besoin de financement. Sans serveur.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Scalancy"
+      },
+      "homepage": "https://scalancy.com",
+      "license": "MIT",
+      "keywords": ["business plan", "levée de fonds", "prévisionnel"]
+    }
+  ]
+}

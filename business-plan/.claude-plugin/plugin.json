@@ -1,0 +1,21 @@
+{
+  "name": "business-plan",
+  "displayName": "Business plan guidé",
+  "version": "0.1.0",
+  "description": "Business plan guidé : Claude vous guide pas à pas dans l'exercice du business plan, de façon fluide et fiable. Il pose les bonnes questions, simule tout le plan et ses scénarios avant tout Excel, chiffre chaque arbitrage pour que vous décidiez, calibre le besoin de financement, puis sort un Excel définitif entièrement en formules. Sans serveur : vos données restent dans votre espace Claude.",
+  "author": {
+    "name": "Scalancy",
+    "url": "https://scalancy.com"
+  },
+  "homepage": "https://scalancy.com",
+  "repository": "https://github.com/mvscalancy/scalancy-plugins",
+  "license": "MIT",
+  "keywords": [
+    "business plan",
+    "BP",
+    "levée de fonds",
+    "prévisionnel",
+    "modèle financier",
+    "direction financière"
+  ]
+}
